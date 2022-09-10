@@ -1,4 +1,4 @@
-(See [this outline](https://github.com/rethinkpriorities/methodology-statistics-design/discussions/6) (I should probably move that into the current wiki.)
+(See [this outline](https://github.com/rethinkpriorities/methodology-statistics-design/discussions/6), which I should probably move that into the current wiki.)
 
 # Preamble meeting (1 week)
 
