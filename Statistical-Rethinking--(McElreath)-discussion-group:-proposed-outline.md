@@ -52,4 +52,69 @@ Linear prediction:
 Curves from lines: Polynomial models and Splines
 
 
+# 5: Causal inference ... "The Many Variables & The Spurious Waffles"
+
+DR: This material is interesting, but I think there are better resources on causal inference we might want to supplement this with. Still, given the importance of the issue and how he returns, to it, I think we probably should devote 1-2 weeks to causal inference. 
+
+*Or could this material be skipped and deferred to a separate causal inference reading group?*
+
+# 6: The Haunted DAG & The Causal Terror 
+
+# 7a: Complexity, regularization, prediction: "Ulysses' Compass"
+
+
+# 7b... 
+
+Lots of material here, not sure how we should split it up but I think it needs at least 2 sessions
+
+
+# 8a: Interaction/moderation: "Conditional Manatees"
+
+1-2 sessions?
+
+(DR: perhaps not to be confused with *mediation*, which is very hard to measure.)
+
+# 9: Markov Chain Monte Carlo
+
+DR: I assume this needs at least 2 weeks ... unless we can skip it as a "black box" and return to it later 
+
+# 10: Big Entropy and the Generalized Linear Model
+
+This gets rather mathematically technical but let's try not to be scared.
+
+2 sessions/weeks for this one?
+
+# 11: GLMs for non-continuous data (Binomial, Poisson, etc.) "God Spiked the Integers" 
+
+Also seems mathy but worth it. 1 week, not as comprehensive
+
+# 12: Extensions of the above Glms for overdispersion, ordering, etc... "Monsters and Mixtures"
+
+Also seems mathy but worth it. 1 week?
+
+# 13: Multilevel (aka 'mixed') models: "Models With Memory"
+
+DR: This is ~the chapter I'm most interested in. Any way we can get here earlier?
+
+This seems very important to our work, so maybe give it 2 weeks.
+
+# 14: "Adventures in Covariance" 
+
+This seems to go in a bunch of fancy directions. Probably needs at least 2 weeks.
+
+- Advanced varying slopes
+- Instruments and causal designs (what's the connection to the varying slopes thing?) 
+
+# 15: Missing Data and Other Opportunities
+
+A useful application. Hopefully if we get this far we'll be so smart we can do it in 1 week?
+
+# 16: Bespoke examples ("Generalized Linear Madness")
+
+# 17: Some editorializing by the author ("Horoscopes")
+
+This doesn't really need a lot of work but we could use this as an opportunity for a recap discussion
+
+
+
 
