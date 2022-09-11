@@ -1,4 +1,4 @@
-Off the top of my head I'd say to skim / cut:
+*Off the top of my head I'd say to skim / cut:*
 
 -  the material on information criteria (there are lots of alternative model comparison devices, IC are falling out of favor a bit), 
 
@@ -12,7 +12,7 @@ Off the top of my head I'd say to skim / cut:
   - (when I taught the book back in [2019-2020 those took longer to understand for many but often that material was too specific for attendees’ needs, it's more standalone so you can mix and match the more relevant stuff)
 
 
-Looking through the table of contents, I think my answer would also depend on the background of participants in this.
+*Looking through the ToC* ...m  answer would also depend on the background of participants...
 
 -  E.g. chapter 4 sounds like it's on the central limit theorem and more commonly covered topics, though maybe the ending bit on splines could be new to some. 
 
