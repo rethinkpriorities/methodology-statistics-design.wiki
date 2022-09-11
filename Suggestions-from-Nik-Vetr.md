@@ -9,7 +9,7 @@
 
 - and whichever of the later subsections don't have specific models that interest you 
 
-  - (when I taught the book back in [2019-2020 those took longer to understand for many but often that material was too specific for attendees’ needs, it's more standalone so you can mix and match the more relevant stuff)
+  - (when I taught the book back in 2019-2020 those took longer to understand for many but often that material was too specific for attendees’ needs, it's more standalone so you can mix and match the more relevant stuff)
 
 
 *Looking through the ToC* ...m  answer would also depend on the background of participants...
