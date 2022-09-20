@@ -6,7 +6,7 @@ Discuss organization, installing relevant software packages, goals and interests
 
 # Chapter 1: The Golem of Prague (1-2 weeks)
 
-Supplement with McElreath video on 'what standard statistical tests actually do' vs what they thing they are doing.
+Supplement with McElreath video on 'what standard statistical tests actually do' vs what people think they are doing.
 
 # 2a: Small worlds, part 1
 
