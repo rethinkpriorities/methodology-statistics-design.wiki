@@ -86,7 +86,7 @@ This gets rather mathematically technical but let's try not to be scared.
 
 1 sessions/weeks for this one?
 
-Nik: idk how useful the maxent stuff would be ^[you can use it to "justify" things like priors, but I think a better response to detractors is just to ask what values they think are plausible a priori and assess sensitivity to prior choice that way, or do an “expert elicitation” type thing]
+_Nik: idk how useful the maxent stuff would be. (You can use it to "justify" things like priors, but I think a better response to detractors is just to ask what values they think are plausible a priori and assess sensitivity to prior choice that way, or do an “expert elicitation” type thing])
 
 
 # 11: GLMs for non-continuous data (Binomial, Poisson, etc.) "God Spiked the Integers"
