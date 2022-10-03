@@ -1,6 +1,6 @@
 (See [this overview discussion](https://github.com/rethinkpriorities/methodology-statistics-design/discussions/6), which I should probably move that into the current wiki.)
 
-# Preamble meeting (1 week)
+# [Preamble meeting (1 week)](https://github.com/rethinkpriorities/methodology-statistics-design/wiki/Statistical-Rethinking-:-Preamble-meeting)
 
 Discuss organization, installing relevant software packages, goals0 and interests
 
