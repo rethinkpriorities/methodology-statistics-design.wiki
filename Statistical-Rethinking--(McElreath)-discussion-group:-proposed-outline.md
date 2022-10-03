@@ -2,7 +2,7 @@
 
 # Preamble meeting (1 week)
 
-Discuss organization, installing relevant software packages, goals and interests
+Discuss organization, installing relevant software packages, goals0 and interests
 
 # Chapter 1: The Golem of Prague (1-2 weeks)
 
@@ -76,7 +76,9 @@ Lots of material here, not sure how we should split it up but I think it needs a
 
 # 9: Markov Chain Monte Carlo
 
-DR: I assume this needs at least 2 weeks ... unless we can skip it as a "black box" and return to it later
+0-1 sessions 
+
+DR: Let's just skim this and mainly treat it as black box (as Nik suggested)
 
 # 10: Big Entropy and the Generalized Linear Model
 
