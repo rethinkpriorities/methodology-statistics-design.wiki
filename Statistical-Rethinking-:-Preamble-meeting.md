@@ -112,12 +112,18 @@ We may return to this again in a 'repeat reading group', and we can also engage 
 
 # Discussion and resource-building space/system
 
+1. Simple google doc to organize and link everything week by week (@willem, please link it here)
+
+- Ideally share links to our notes if we have anything
+- Outline/prepare items 1-4 above, pasting in if it's short, otherwise linking 
+
+2. DR Quarto subchapter (goal)
+
+DR: I hope to have a subchapter in our ['methods book'](https://rethinkpriorities.github.io/methodology-statistics-design/) for each McElreath chapter. This should combine key insights/notes from McElreath and key elements of the 'love letter' recode. I will probably put some of the more extensive Q&A there. Hopefully that will be a place to engage asynchronously on code, math, and more intricate issues.
 
 
 <!-- 
 DR  thoughts ...  try to have a shared coding and writing space (maybe integrate with the [methods](https://rethinkpriorities.github.io/methodology-statistics-design/) book) I’ve been trying to get going (in the present Github repo). 
-
-
 
 **Previous ideas/tools:**
 
