@@ -1,5 +1,7 @@
 # Planning discussion and working group 
 
+*Moved from outline gist*
+
 [Statistical Rethinking](https://xcelab.net/rm/statistical-rethinking/) (perhaps with [this tidy coding](https://bookdown.org/ajkurz/Statistical_Rethinking_recoded/) supplement), also incorporating (McElreath Youtube)[https://www.youtube.com/watch?v=BYUykHScxj8] as supplements.
 
 RP: see [this slack thread](https://rethinkpriorities.slack.com/archives/C01CFE81NGL/p1661267767021819)
