@@ -152,7 +152,7 @@ DR  thoughts ...  try to have a shared coding and writing space (maybe integrate
 Note: we also have the `statistical_rethinking_book_club` Slack group for impromptu discussion [link](https://rethinkpriorities.slack.com/archives/C044T41HWTU/p1664743738095489)
 
 
-# Proposed outline: see [editable shared WIKI](https://github.com/rethinkpriorities/methodology-statistics-design/wiki/Statistical-Rethinking--(McElreath)-discussion-group:-proposed-outline)
+# Proposed outline: see [HERE](https://github.com/rethinkpriorities/methodology-statistics-design/wiki/Statistical-Rethinking--(McElreath)-discussion-group:-proposed-outline)
 
 (WIP, may cut or skim some things, may add alternate resources, e.g., for causal inference )
 
