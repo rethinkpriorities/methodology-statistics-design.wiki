@@ -7,7 +7,9 @@
 1. Improve our understanding and ability to implement and communicate Bayesian statistics (especially in R/Stan); brms 
 
 - Meta-analysis and mixed models as a particular focus
-- Also incorporate other 'rethought statistical ideas
+- Equivalence testing 
+- Feed into a decision framework 
+- Also incorporate other 'rethought statistical' ideas
 
 (DR: Causal inference is also very relevant but I'm not sure McElreath has the best treatment of this)
 
@@ -18,6 +20,19 @@
 3. Improve our R coding and other aptitudes
 
 4. Make us smarter and more insightful/finally finish the book
+
+
+*Carmen's conception:* 
+
+1. Applying statistics (to the real world) ... from theoretical knowledge base to practice 
+
+'what tests do I need to do to apply something' 
+
+And 'when apply Bayesian'
+
+2. Coding ... not high priority, that won't be Carmen's role, but will help her to have some context
+
+3. Learn how we apply it and how it is relevant 
 
 
 # Scheduling: when and where
