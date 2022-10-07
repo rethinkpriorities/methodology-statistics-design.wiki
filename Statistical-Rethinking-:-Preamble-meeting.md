@@ -20,6 +20,13 @@
 4. Make us smarter and more insightful/finally finish the book
 
 
+# Scheduling: when and where
+
+Proposed: Fridays at 10:30AM Boston/4:30pm Amsterdam
+
+Proposed: Zoom meeting, with text discussion thread in our Slack channel (`statistical_rethinking_book_club`)
+
+
 # Proposal for weekly agenda 
 
 *DR's conception:*
@@ -87,6 +94,8 @@ We try to have a shared coding and writing space (maybe integrate with the [meth
 - or just a single doc (Willem proposed this)
 
 5. Google collab/Jupyter notebooks
+
+Note: we also have the `statistical_rethinking_book_club` Slack group for impromptu discussion [link](https://rethinkpriorities.slack.com/archives/C044T41HWTU/p1664743738095489)
 
 
 # Proposed outline: see [editable shared WIKI](https://github.com/rethinkpriorities/methodology-statistics-design/wiki/Statistical-Rethinking--(McElreath)-discussion-group:-proposed-outline)
