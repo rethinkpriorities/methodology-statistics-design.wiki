@@ -1,6 +1,22 @@
-**Goal:** Discuss organization, installing relevant software packages, goals and interests
+**Meeting goal:** Discuss organization, installing relevant software packages, goals and interests
 
-See overview discussion below 
+# Goals of this reading group (DR)
+
+1. Improve our understanding and ability to implement and communicate Bayesian statistics (especially in R/Stan); brms 
+
+- Meta-analysis and mixed models as a particular focus
+- Also incorporate other 'rethought statistical ideas
+
+(DR: Causal inference is also very relevant but I'm not sure McElreath has the best treatment of this)
+
+2. Building resources and organization for the above, tying it in with our current work
+
+- Possible links to VOI and 'statistics for decision-making?'
+
+3. Improve our R coding and other aptitudes
+
+4. Make us smarter and more insightful/finally finish the book
+
 
 # Proposal for weekly agenda (DR)
 
@@ -21,5 +37,51 @@ Ideally, prepare (and 'write into the collab space before the meeting' or link y
 3. Unresolved questions or doubts they have from the chapter (others may be able to answer these!)
 
 4. Anything that might be applied to RP/research work, or another relevant application of the reading
+
+
+# Planning discussion and working group 
+
+*Moved from outline gist*
+
+[Statistical Rethinking](https://xcelab.net/rm/statistical-rethinking/) (perhaps with [this tidy coding](https://bookdown.org/ajkurz/Statistical_Rethinking_recoded/) supplement), also incorporating (McElreath Youtube)[https://www.youtube.com/watch?v=BYUykHScxj8] as supplements.
+
+RP: see [this slack thread](https://rethinkpriorities.slack.com/archives/C01CFE81NGL/p1661267767021819)
+
+## Pace/discussion
+
+DR:  By ‘very slow’ I am thinking like... Max pace of 2 weeks per chapter to move us along.
+
+We focus on discussing our main conceptual and technical stumbling blocks; it's OK to bring in work-concepts (at least s.t. confidentiality) and refer back to previous chapters.
+
+We may return to this again in a 'repeat reading group', and we can also engage a lot ex-post via discussions in the shared resource
+
+# Who is involved?
+
+- Should we try to include people from outside RP in this?
+
+- Should we have 'occasional visiting experts' to check in with us and help us get unstuck/check our understanding?
+
+
+## Choose and organize a discussion and resource-building space/system
+
+We try to have a shared coding and writing space (maybe integrate with the [methods](https://rethinkpriorities.github.io/methodology-statistics-design/) book) I’ve been trying to get going (in the present Github repo). But we should figure out how to make this accessible to everyone; can incorporate it in later.
+
+**Ideas/tools:**
+
+1. This wiki, linked to other things and hosted content
+
+2. Notion or Gitbook with links/embeds
+
+3. Quarto or Rmd with some sort of collaborative hosting (git is maximally formal, Rstudio cloud might work?)
+
+4. Google docs *with an organizing system* (e.g,. gdocwiki)
+
+5. Google collab/Jupyter notebooks
+
+
+
+# Proposed outline: see [editable shared WIKI](https://github.com/rethinkpriorities/methodology-statistics-design/wiki/Statistical-Rethinking--(McElreath)-discussion-group:-proposed-outline)
+
+(Working on it, may cut or skim some things, may add alternate resources, e.g., for causal inference )
 
 
