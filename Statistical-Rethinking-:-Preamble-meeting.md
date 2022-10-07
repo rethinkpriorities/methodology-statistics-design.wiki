@@ -82,6 +82,8 @@ Willem 'doesn't want to summarize' ... better a '2 sentence version'
 
 *DR: To me this is the most important part*
 
+Homework: find someone to help us, or post on Stackoverflow etc and bring it back in the next week
+
 3. A 'new thing or insight' you learned from the reading; e.g., a doubt they had always had that the reading explained. Ideally something you now understand well enough to explain or teach it. 
 
 4. Anything that might be applied to RP/research work, or another relevant application of the reading
@@ -99,20 +101,25 @@ DR:  By ‘very slow’ I am thinking like... as slow as 2-3 weeks per chapter t
 
 We focus on discussing our main conceptual and technical stumbling blocks; it's OK to bring in work concepts and problems (at least s.t. confidentiality) and refer back to previous chapters.
 
-We may return to this again in a 'repeat reading group', and we can also engage in ex-post via discussions in the shared resource
+We may return to this again in a 'repeat reading group', and we can also engage ex-post via discussions in the shared resource (but note time constraints)
 
 # Who is involved?
 
-- Should we try to include people from outside RP in this?
+- Should we try to include people from outside RP in this? Not for now.
 
-- Should we have 'occasional visiting experts' to check in with us and help us get unstuck/check our understanding?
+- Ideally,  we have 'occasional visiting experts' to check in with us and help us get unstuck/check our understanding?
 
 
-# Choose and organize a discussion and resource-building space/system
+# Discussion and resource-building space/system
 
-We try to have a shared coding and writing space (maybe integrate with the [methods](https://rethinkpriorities.github.io/methodology-statistics-design/) book) I’ve been trying to get going (in the present Github repo). But we should figure out how to make this accessible to everyone; DR can incorporate content in later.
 
-**Ideas/tools:**
+
+<!-- 
+DR  thoughts ...  try to have a shared coding and writing space (maybe integrate with the [methods](https://rethinkpriorities.github.io/methodology-statistics-design/) book) I’ve been trying to get going (in the present Github repo). 
+
+
+
+**Previous ideas/tools:**
 
 1. This wiki, linked to other things and hosted content
 
@@ -127,11 +134,13 @@ We try to have a shared coding and writing space (maybe integrate with the [meth
 
 5. Google collab/Jupyter notebooks
 
+-->
+
 Note: we also have the `statistical_rethinking_book_club` Slack group for impromptu discussion [link](https://rethinkpriorities.slack.com/archives/C044T41HWTU/p1664743738095489)
 
 
 # Proposed outline: see [editable shared WIKI](https://github.com/rethinkpriorities/methodology-statistics-design/wiki/Statistical-Rethinking--(McElreath)-discussion-group:-proposed-outline)
 
-(Working on it, may cut or skim some things, may add alternate resources, e.g., for causal inference )
+(WIP, may cut or skim some things, may add alternate resources, e.g., for causal inference )
 
 
