@@ -60,11 +60,6 @@ Proposed: Zoom meeting, with text discussion thread in our Slack channel (`stati
 
 # Proposal for weekly agenda 
 
-*DR's conception:*
-
-## Possible roles: Leader
-
-Make one person the 'leader' for each week (?) and they can set an agenda and 'own' the week's progress, and (ideally) recording/documenting things into our shared resource
 
 ## Preparation for each week (everyone, but definitely the leader)
 
@@ -88,6 +83,18 @@ Homework: find someone to help us, or post on Stackoverflow etc and bring it bac
 
 4. Anything that might be applied to RP/research work, or another relevant application of the reading
 
+
+Note, we are going to work *without* a 'weekly leader' for now.
+
+<!--
+
+*DR's conception:*
+
+## Possible roles: Leader
+
+Make one person the 'leader' for each week (?) and they can set an agenda and 'own' the week's progress, and (ideally) recording/documenting things into our shared resource
+
+-->
 
 # Planning discussion and working group 
 
