@@ -2,7 +2,7 @@
 
 # [Preamble meeting (1 week)](https://github.com/rethinkpriorities/methodology-statistics-design/wiki/Statistical-Rethinking-:-Preamble-meeting)
 
-Discuss organization, installing relevant software packages, goals0 and interests
+Discuss organization, installing relevant software packages, goals and interests
 
 # Chapter 1: The Golem of Prague (1-2 weeks)
 
