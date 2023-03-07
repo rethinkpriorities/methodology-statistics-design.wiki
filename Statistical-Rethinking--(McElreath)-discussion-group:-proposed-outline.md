@@ -110,6 +110,7 @@ This seems to go in a bunch of fancy directions. Probably needs at least 2 weeks
 - Advanced varying slopes
 - Instruments and causal designs (what's the connection to the varying slopes thing?)
 
+
 # 15: Missing Data and Other Opportunities
 
 A useful application. Hopefully if we get this far we'll be so smart we can do it in 1 week?
